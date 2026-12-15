@@ -1,0 +1,32 @@
+{"prompt": "Write a short story about a lighthouse keeper who discovers a message in a bottle."}
+{"prompt": "Explain the difference between TCP and UDP to a first-year computer science student."}
+{"prompt": "Write a Python function that returns the longest palindromic substring of a string, and explain its complexity."}
+{"prompt": "Summarize the causes and consequences of the French Revolution in about 200 words."}
+{"prompt": "What are the main trade-offs between microservices and a monolithic architecture?"}
+{"prompt": "Compose a polite email to a landlord asking for a broken heater to be repaired."}
+{"prompt": "Solve step by step: a train leaves at 3pm travelling 60 km/h; another leaves the same station at 4pm at 90 km/h. When does the second catch up?"}
+{"prompt": "Describe how photosynthesis works, including the light-dependent and light-independent reactions."}
+{"prompt": "Give me a 5-day travel itinerary for Kyoto with a focus on food and temples."}
+{"prompt": "Write a SQL query that finds the top 3 customers by total order value in each country, and explain it."}
+{"prompt": "What is gradient descent, and why does the learning rate matter?"}
+{"prompt": "Draft a product description for a waterproof hiking backpack."}
+{"prompt": "Explain the Monty Hall problem and why switching doors is the better strategy."}
+{"prompt": "Write a haiku sequence (three haikus) about the changing seasons."}
+{"prompt": "Compare the economic policies of Keynesianism and monetarism."}
+{"prompt": "Write a bash script that backs up a directory to a timestamped tar.gz and deletes backups older than 7 days."}
+{"prompt": "How does public-key cryptography allow two strangers to communicate securely?"}
+{"prompt": "Role-play as a museum guide describing the Mona Lisa to a group of children."}
+{"prompt": "List ten practical tips for improving sleep quality, with a one-line justification each."}
+{"prompt": "Explain what a transformer neural network is and how self-attention works."}
+{"prompt": "Write a persuasive paragraph arguing that cities should invest in bike lanes."}
+{"prompt": "Implement a binary search tree in Python with insert, search and in-order traversal."}
+{"prompt": "What were the main achievements of the Apollo program?"}
+{"prompt": "Rewrite the following sentence in a more formal tone: 'hey, can u send me the report asap? thx'."}
+{"prompt": "A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost? Explain."}
+{"prompt": "Describe the water cycle as if you were a single drop of water."}
+{"prompt": "Give a beginner-friendly explanation of how a hash map works and when it degrades."}
+{"prompt": "Write a cover letter for a junior data analyst position."}
+{"prompt": "What are the ethical considerations around facial recognition technology?"}
+{"prompt": "Explain the rules of chess briefly, then suggest three opening principles for beginners."}
+{"prompt": "Write a JavaScript debounce function and explain a use case for it."}
+{"prompt": "Summarize the plot of a fictional mystery novel set on a Mars colony."}

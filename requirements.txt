@@ -1,0 +1,6 @@
+vllm>=0.10.0
+torch
+transformers
+datasets
+numpy
+scipy

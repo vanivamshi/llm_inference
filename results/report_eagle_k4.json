@@ -1,0 +1,61 @@
+{
+  "eagle_config": {
+    "mode": "eagle",
+    "num_spec_tokens": 4,
+    "batch_size": 1,
+    "max_tokens": 256
+  },
+  "env": {
+    "vllm": "0.35.0",
+    "python": "3.12.3",
+    "gpu": "NVIDIA A40"
+  },
+  "speed": {
+    "baseline_tok_per_s": 35.57436931559091,
+    "eagle_tok_per_s": 57.19991043043923,
+    "throughput_speedup": 1.607896683227232,
+    "baseline_wall_s": 479.6711882259988,
+    "eagle_wall_s": 297.9200469330026,
+    "per_request_speedup_median": 1.6010831245677748,
+    "per_request_speedup_p10_p90": [
+      1.2748624540360138,
+      2.0491233653964644
+    ]
+  },
+  "acceptance": {
+    "num_drafts": 7157,
+    "draft_tokens": 28628,
+    "accepted_tokens": 9902,
+    "acceptance_rate": 0.3458851474081319,
+    "mean_acceptance_length": 2.3835405896325277,
+    "per_position_acceptance": [
+      0.6835266172977504,
+      0.3920637138465838,
+      0.20329747100740533,
+      0.10465278748078805
+    ]
+  },
+  "greedy_equivalence": {
+    "num_requests": 80,
+    "exact_match_rate": 0.425,
+    "mean_matching_prefix_fraction": 0.6160801058666296,
+    "median_first_divergence_pos": 73.5
+  },
+  "distribution": {
+    "baseline_vs_eagle": {
+      "num_cells": 128,
+      "mean_tvd": 0.144378662109375,
+      "num_tests": 116,
+      "reject_rate_at_0.05": 0.0,
+      "min_pvalue_bonferroni": 1.0
+    },
+    "baseline_vs_baseline_ref": {
+      "num_cells": 128,
+      "mean_tvd": 0.152130126953125,
+      "num_tests": 123,
+      "reject_rate_at_0.05": 0.024390243902439025,
+      "min_pvalue_bonferroni": 0.024750602099239273
+    },
+    "tvd_ratio_vs_noise_floor": 0.9490471414242728
+  }
+}
